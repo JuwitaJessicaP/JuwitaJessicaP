@@ -1,37 +1,80 @@
-# Hi there 👋 I'm Juwita Jessica Pangestu  
+<div align="center">
 
-🎓 **Finance Major @ University of Washington, Foster School of Business**  
-💡 Passionate about blending **analytical excellence** with **creative vision** to drive financial innovation and meaningful impact.  
+<a href="https://juwitajessica.com">
+  <img src="https://juwitajessica.com/logo/logo.png" alt="Juwita Jessica Pangestu" width="180">
+</a>
 
----
+# Juwita Jessica Pangestu
 
-## 🌟 About Me
-- 📊 Strong foundation in **financial analysis, accounting, and management**  
-- 🎨 Experienced in **content creation, editing, and design**  
-- 🌱 Currently focused on **finance, business strategy, and data-driven decision making**  
-- 💼 Treasurer @ Bellevue Indonesian Club • Accountant @ BC Tech Club  
+**Finance & Information Systems at the University of Washington Foster School of Business**
 
----
+Business · Technology · Product · Strategy
 
-## 🚀 Projects
-🔹 [**Portfolio Website**](https://juwitajessica.com) – My personal site showcasing education, experience, and creative work.  
-🔹 [**Cyclistic Bike-Share Case Study**](https://github.com/JuwitaJessicaP/Cyclistic-Bike-Share-Case-Study) – A data analytics case study using **SQL + BigQuery + Looker Studio**.  
-🔹 [**IShowStream**](https://github.com/JosephDavisC/IShowStream) – An AI-Powered Multi-Agent Twitch Chat Analytics Platform.  
+[Portfolio](https://juwitajessica.com) · [LinkedIn](https://www.linkedin.com/in/juwita-jessica-pangestu/)
+
+</div>
 
 ---
 
-## 📚 Education
-- 🎓 **University of Washington** – B.A. in Finance (2025–2027, Foster School of Business)  
-- 🎓 **Bellevue College** – A.A.S. in Business Administration & Management (2023–2025)  
+## About Me
+
+Hi, I'm Jessica. I'm a Finance and Information Systems student at the University of Washington's Foster School of Business and an Annual Dean's List recipient for 2025–2026.
+
+I'm interested in the space where business and technology meet. I enjoy understanding how businesses work, finding opportunities, and turning ideas into products and decisions that create real value.
+
+This past summer, I worked as a Product Manager Intern at Whitespace Solutions, where I contributed to product strategy, market research, user flows, and interface design for AI-powered products.
+
+My interests span product, strategy, finance, analytics, design, and AI. I especially enjoy work that lets me combine analytical thinking with creativity.
+
+## Selected Work
+
+### AI Transfer Evaluation Tool
+**1st Place — Anthropic Claude Hackathon at UW**
+
+Built an AI-powered tool using Claude Vision to help evaluate transfer-credit equivalencies.
+
+### Cyclistic Bike-Share Case Study
+
+Analyzed bike-share behavior and customer patterns using SQL, BigQuery, and Looker Studio.
+
+[View Project](https://github.com/JuwitaJessicaP/Cyclistic-Bike-Share-Case-Study)
+
+### IShowStream
+
+An AI-powered multi-agent platform for analyzing Twitch chat and audience engagement.
+
+[View Project](https://github.com/JosephDavisC/IShowStream)
+
+## What I Work With
+
+**Product & Strategy**  
+Product Strategy · Market Research · Business Analysis · Product Discovery · User Flows
+
+**Finance & Analytics**  
+Financial Analysis · SQL · BigQuery · Looker Studio · Data Analysis
+
+**Design & Technology**  
+UI/UX · Prototyping · AI Tools · Digital Design
+
+## Education
+
+**University of Washington — Foster School of Business**  
+B.A. Business Administration — Finance & Information Systems  
+2025–2027  
+Annual Dean's List, 2025–2026
+
+**Bellevue College**  
+Business Administration & Management  
+2023–2025
+
+## Outside of Work
+
+Outside of school and work, I enjoy singing, playing tennis, creating digital art, and exploring new places.
 
 ---
 
-## 📫 Let’s Connect
-🌐 [Portfolio Website](https://juwitajessica.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/juwita-jessica-pangestu/)  
-📸 [Instagram](https://www.instagram.com/juwitajessicaa/)  
-💻 [GitHub](https://github.com/JuwitaJessicaP)  
+<div align="center">
 
----
+[juwitajessica.com](https://juwitajessica.com)
 
-✨ *“Finance is more than numbers — it’s about creating impact through insight and innovation.”*
+</div>

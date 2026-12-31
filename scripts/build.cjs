@@ -29,6 +29,6 @@ const svg=(name,w,h,layers)=>fs.writeFileSync(path.join(OUT,name+'.svg'),`<svg x
  const leafW=webp(leaf,'leaf',70);
  const el=async(id,sel,q)=>{await only(p,sel?`.p *{visibility:hidden}#${id} ${sel},#${id} ${sel} *{visibility:visible!important}`:'');return webp(await p.locator('#'+id).screenshot({omitBackground:true}),id+(sel||'').replace(/\W/g,''),q)};
  svg('love',1600,430,[[await el('love','.bg')],[leafW,'l',-150,-260,1900,1250],[await el('love','[data-write]'),'w']]);
- for(const id of ['cateroute','transfer','ishowstream','b-site','b-linkedin','b-email']) fs.writeFileSync(path.join(OUT,id+'.webp'),await el(id,'',84));
+ for(const id of ['frame-cateroute','frame-transfer','frame-ishowstream','b-site','b-linkedin','b-email']) fs.writeFileSync(path.join(OUT,id+'.webp'),await el(id,'',84));
  await b.close();fs.rmSync(T,{recursive:true});
 })();

@@ -28,9 +28,7 @@ const svg=(name,w,h,layers)=>fs.writeFileSync(path.join(OUT,name+'.svg'),`<svg x
  const leaf=Buffer.from((await p.evaluate(async()=>{const i=new Image();i.src='/site/img/leaf-light.webp';await i.decode();const c=document.createElement('canvas');c.width=900;c.height=Math.round(900*i.height/i.width);const x=c.getContext('2d');x.drawImage(i,0,0,c.width,c.height);const d=x.getImageData(0,0,c.width,c.height);for(let k=0;k<d.data.length;k+=4){const a=(255-d.data[k])*d.data[k+3]/255;d.data[k]=38;d.data[k+1]=14;d.data[k+2]=6;d.data[k+3]=a*.5}x.putImageData(d,0,0);return c.toDataURL('image/png')})).split(',')[1],'base64');
  const leafW=webp(leaf,'leaf',70);
  const el=async(id,sel,q)=>{await only(p,sel?`.p *{visibility:hidden}#${id} ${sel},#${id} ${sel} *{visibility:visible!important}`:'');return webp(await p.locator('#'+id).screenshot({omitBackground:true}),id+(sel||'').replace(/\W/g,''),q)};
- svg('wall',1600,900,[[await el('wall','.bg')],[leafW,'l',-150,-160,1900,1250],[await el('wall','[data-top]',84)],[await el('wall','[data-write]'),'w']]);
  svg('love',1600,430,[[await el('love','.bg')],[leafW,'l',-150,-260,1900,1250],[await el('love','[data-write]'),'w']]);
- for(const id of ['cateroute','whitespace','transfer','ishowstream','cyclistic','bnpl','tools','cateroute-phone','whitespace-phone','b-site','b-linkedin','b-email']) fs.writeFileSync(path.join(OUT,id+'.webp'),await el(id,'',84));
- for(const id of ['h-work','h-projects','h-tools']) for(const [m,c] of [['light','#9e4b30'],['dark','#e9b99c']]){await only(p,`html,body{background:transparent!important}#${id}{color:${c}}`);fs.writeFileSync(path.join(OUT,`${id}-${m}.webp`),webp(await p.locator('#'+id).screenshot({omitBackground:true}),id+m,90))}
+ for(const id of ['cateroute','transfer','ishowstream','b-site','b-linkedin','b-email']) fs.writeFileSync(path.join(OUT,id+'.webp'),await el(id,'',84));
  await b.close();fs.rmSync(T,{recursive:true});
 })();
